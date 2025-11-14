@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clipper</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-width: 300px;
+            padding: 15px;
+            margin: 0;
+            background-color: #f4f7f9;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        #site-info {
+            font-size: 14px;
+            color: #7f8c8d;
+            margin-bottom: 10px;
+        }
+        #status {
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 15px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            background-color: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            border-left: 5px solid #3498db;
+            font-weight: 500;
+        }
+        li:hover {
+            background-color: #e0e6e8;
+        }
+    </style>
+</head>
+<body>
+    <h3> Clipper MVP</h3>
+    
+    <p id="site-info">Loading site...</p>
+    
+    <div id="status">Checking for coupons...</div>
+    
+    <ul id="coupon-list">
+        </ul>
+
+    <script src="popup.js"></script>
+</body>
+</html>
